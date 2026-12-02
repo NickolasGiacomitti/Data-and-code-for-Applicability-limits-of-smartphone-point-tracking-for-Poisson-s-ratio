@@ -1,0 +1,16 @@
+window,test,mean,lo,hi
+"all frames [0, N)",PAT1_1,-1.0466,-1.08041,-0.987061
+"all frames [0, N)",PAT1_2,-0.547226,-0.623076,-0.395621
+"all frames [0, N)",PAT1_3,-0.535342,-0.626429,-0.374041
+"all but the last frame [0, N-1)",PAT1_1,-0.679045,-0.721639,-0.609785
+"all but the last frame [0, N-1)",PAT1_2,-0.548124,-0.61979,-0.40486
+"all but the last frame [0, N-1)",PAT1_3,-0.567108,-0.654498,-0.421724
+"[0, N-3)  (end discarded, start kept)",PAT1_1,-0.667542,-0.70134,-0.607863
+"[0, N-3)  (end discarded, start kept)",PAT1_2,-0.561056,-0.633009,-0.41717
+"[0, N-3)  (end discarded, start kept)",PAT1_3,-0.628404,-0.748197,-0.514388
+"first six frames [0, 6)",PAT1_1,-0.921236,-1.0509,-0.742117
+"first six frames [0, 6)",PAT1_2,-0.825654,-0.830387,-0.823223
+"first six frames [0, 6)",PAT1_3,-1.0038,-1.12079,-0.850411
+"retained window [3, N-3)",PAT1_1,-0.396274,-0.549805,-0.142715
+"retained window [3, N-3)",PAT1_2,-0.019759,-0.040289,-0.00922772
+"retained window [3, N-3)",PAT1_3,-0.236181,-0.3884,-0.104079

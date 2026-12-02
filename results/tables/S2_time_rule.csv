@@ -1,0 +1,19 @@
+material,start_time_s,nu_mean_of_specimen_means,frames_in_window_median,frames_in_window_min,tests_with_fewer_than_3_frames
+PDMS,0,0.478,18,10,0
+PDMS,6,0.463,16,8,0
+PDMS,8,0.460,15,7,0
+PDMS,10,0.457,14.5,6,0
+PDMS,12,0.453,14,6,0
+PDMS,14,0.451,13.5,5,0
+PLA,0,0.579,10,9,0
+PLA,6,0.360,7,5,0
+PLA,8,0.327,6,4,0
+PLA,10,0.290,5,3,0
+PLA,12,0.284,4,2,1
+PLA,14,0.300,3,1,2
+PLA + flax,0,0.724,9,8,0
+PLA + flax,6,0.452,6.5,5,0
+PLA + flax,8,0.349,5,4,0
+PLA + flax,10,0.299,4,2,1
+PLA + flax,12,0.277,3.5,1,1
+PLA + flax,14,0.340,2.5,0,3

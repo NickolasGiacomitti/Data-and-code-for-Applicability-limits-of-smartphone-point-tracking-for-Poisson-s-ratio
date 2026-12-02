@@ -1,0 +1,5 @@
+# versions used to produce the results of the paper (any recent version is expected to give the same numbers to the last digits)
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+# tested with: numpy 2.5.3, scipy 1.18.1, matplotlib 3.11.2, Python 3.13.17

@@ -1,0 +1,8 @@
+# analysis (code/): versions used to produce the results of the paper
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+# tracking program (tracking/)
+opencv-python>=4.8
+tqdm>=4.66
+# tested with: Python 3.13, numpy 2.2-2.5, scipy 1.16-1.18, matplotlib 3.10-3.11, opencv-python 4.12, tqdm 4.67

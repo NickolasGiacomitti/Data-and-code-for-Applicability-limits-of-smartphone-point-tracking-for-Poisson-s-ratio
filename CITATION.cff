@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article (preferred-citation) and this software record."
+type: software
+title: "Smartphone point tracking for Poisson’s ratio: software and data"
+abstract: >-
+  Four-point tracking program for smartphone image sequences of tensile tests,
+  an example image sequence, and the tracking files, stationary recordings,
+  strain-gauge records and analysis scripts behind the article.
+version: 1.1.0
+date-released: 2026-12-02
+doi: 10.5281/zenodo.23692147    # concept DOI (all versions); version 1.0 is 10.5281/zenodo.23692148
+license: MIT
+repository-code: "https://github.com/NickolasGiacomitti/Data-and-code-for-Applicability-limits-of-smartphone-point-tracking-for-Poisson-s-ratio"
+authors:
+  - family-names: Giacomitti
+    given-names: Nickolas
+    affiliation: "Instituto Politécnico de Bragança, Escola Superior de Tecnologia e Gestão, Bragança, Portugal"
+  - family-names: Stein
+    given-names: Felipe Y. M.
+    affiliation: "Instituto Politécnico de Bragança, Escola Superior de Tecnologia e Gestão, Bragança, Portugal"
+  - family-names: Josefovicz
+    given-names: Matheus
+    affiliation: "Instituto Politécnico de Bragança, Escola Superior de Tecnologia e Gestão, Bragança, Portugal"
+  - family-names: da Rocha e Silva
+    given-names: João
+    affiliation: "Instituto Politécnico de Bragança, Escola Superior de Tecnologia e Gestão, Bragança, Portugal"
+  - family-names: Ribeiro
+    given-names: João E. P. C.
+    affiliation: "Instituto Politécnico de Bragança, Escola Superior de Tecnologia e Gestão, Bragança, Portugal"
+    email: jribeiro@ipb.pt
+keywords:
+  - Poisson's ratio
+  - smartphone
+  - point tracking
+  - optical extensometry
+  - measurement uncertainty
+  - common-mode error
+preferred-citation:
+  type: article
+  title: "Smartphone Point Tracking for Poisson’s Ratio: Common-Mode Failure and Signal-to-Uncertainty Screening"
+  authors:
+    - family-names: Giacomitti
+      given-names: Nickolas
+    - family-names: Stein
+      given-names: Felipe Y. M.
+    - family-names: Josefovicz
+      given-names: Matheus
+    - family-names: da Rocha e Silva
+      given-names: João
+    - family-names: Ribeiro
+      given-names: João E. P. C.
+  journal: "Sensors"
+  year: 2026
+  # volume, issue, start, doi: add when MDPI publishes (Manuscript ID sensors-4616089)
