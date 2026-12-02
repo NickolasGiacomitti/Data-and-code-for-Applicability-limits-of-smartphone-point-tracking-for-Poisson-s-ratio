@@ -6,7 +6,7 @@ abstract: >-
   Four-point tracking program for smartphone image sequences of tensile tests,
   an example image sequence, and the tracking files, stationary recordings,
   strain-gauge records and analysis scripts behind the article.
-version: 1.1.0
+version: 1.1.1
 date-released: 2026-12-02
 doi: 10.5281/zenodo.23692147    # concept DOI (all versions); version 1.0 is 10.5281/zenodo.23692148
 license: MIT
